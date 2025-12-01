@@ -1,0 +1,27 @@
+{
+	"name": "advent-of-code-2024",
+	"version": "1.0.0",
+	"description": "My JavaScript solutions for the [Advent of Code 2024](https://adventofcode.com/2024) programming puzzles.",
+	"type": "module",
+	"scripts": {
+		"start:day": "node scripts/start-day.js",
+		"add:star": "node scripts/add-star.js",
+		"continue:day": "node scripts/continue-day.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mawrkus/advent-of-code-2024.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/mawrkus/advent-of-code-2024/issues"
+	},
+	"homepage": "https://github.com/mawrkus/advent-of-code-2024#readme",
+	"dependencies": {
+		"cheerio": "^1.0.0-rc.12",
+		"dotenv": "^16.0.3",
+		"node-fetch": "^3.3.0"
+	}
+}
